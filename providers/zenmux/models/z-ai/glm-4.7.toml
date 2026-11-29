@@ -11,9 +11,9 @@ knowledge = "2025-01-01"
 open_weights = false
 
 [cost]
-input = 0.28
-output = 1.14
-cache_read = 0.06
+input = 0.29
+output = 1.16
+cache_read = 0.058
 
 [limit]
 context = 200_000
