@@ -15,22 +15,22 @@ open_weights = false
 field = "reasoning_content"
 
 [cost]
-input = 0.03
-output = 0.28
+input = 0.0301
+output = 0.30
 cache_read = 0.00564
 input_audio = 0.423
 
 [[cost.tiers]]
 tier = { size = 32_000 }
-input = 0.06
-output = 0.56
+input = 0.03
+output = 0.30
 cache_read = 0.01128
 input_audio = 0.846
 
 [[cost.tiers]]
 tier = { size = 128_000 }
-input = 0.11
-output = 1.13
+input = 0.03
+output = 0.30
 cache_read = 0.02256
 input_audio = 1.692
 

@@ -15,10 +15,10 @@ open_weights = true
 field = "reasoning_content"
 
 [cost]
-input = 0.3
-output = 1.2
+input = 0.296
+output = 1.18
 cache_read = 0.06
-cache_write = 0.375
+cache_write = 0.000
 
 [limit]
 context = 204_800
