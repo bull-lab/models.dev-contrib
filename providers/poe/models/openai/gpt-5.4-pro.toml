@@ -10,8 +10,8 @@ open_weights = false
 tool_call = true
 
 [cost]
-input = 27
-output = 160
+input = 27.3
+output = 164
 
 [limit]
 context = 1_050_000

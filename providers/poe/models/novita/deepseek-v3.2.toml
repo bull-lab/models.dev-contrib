@@ -10,9 +10,9 @@ open_weights = true
 tool_call = true
 
 [cost]
-input = 0.27
-output = 0.4
-cache_read = 0.13
+input = 0.26
+output = 0.38
+cache_read = 0.131
 
 [limit]
 context = 128_000

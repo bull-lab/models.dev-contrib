@@ -11,10 +11,10 @@ open_weights = false
 tool_call = true
 
 [cost]
-input = 2.6
-output = 13
-cache_read = 0.26
-cache_write = 3.2
+input = 2.58
+output = 12.9
+cache_read = 0.258
+cache_write = 3.22
 
 [limit]
 context = 983_040
