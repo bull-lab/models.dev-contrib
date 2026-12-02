@@ -14,7 +14,7 @@ open_weights = false
 [cost]
 input = 0.40
 output = 2.40
-reasoning = 2.40
+reasoning = 0.00
 
 [limit]
 context = 1_000_000
