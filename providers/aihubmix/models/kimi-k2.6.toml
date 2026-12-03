@@ -17,7 +17,7 @@ field = "reasoning_content"
 
 [cost]
 input = 0.95
-output = 4
+output = 3.9995000000000003
 cache_read = 0.16
 
 [limit]
