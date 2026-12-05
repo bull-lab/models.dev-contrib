@@ -15,8 +15,8 @@ open_weights = false
 field = "reasoning_content"
 
 [cost]
-input = 0.03
-output = 0.28
+input = 0.030136
+output = 0.30136
 cache_read = 0.00564
 input_audio = 0.423
 

@@ -15,8 +15,8 @@ open_weights = false
 field = "reasoning_content"
 
 [cost]
-input = 0.48
-output = 2.41
+input = 0.4958
+output = 2.479
 cache_read = 0.09644
 
 [[cost.tiers]]
