@@ -16,8 +16,8 @@ open_weights = false
 
 
 [cost]
-input = 3.259
-output = 16.296
+input = 3.37008
+output = 16.8526
 
 [limit]
 context = 200_000

@@ -15,9 +15,9 @@ knowledge = "2026-01-31"
 open_weights = false
 
 [cost]
-input = 5.60
-output = 27.99
-cache_read = 0.56
+input = 5.61863
+output = 28.09427
+cache_read = 0.562414
 cache_write = 6.99
 
 [limit]

@@ -12,8 +12,8 @@ temperature = true
 open_weights = true
 
 [cost]
-input = 0.062
-output = 0.408
+input = 0.82546
+output = 2.47638
 
 [limit]
 context = 131_000

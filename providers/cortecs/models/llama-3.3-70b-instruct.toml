@@ -5,8 +5,8 @@ reasoning = true
 reasoning_options = []
 
 [cost]
-input = 0.089
-output = 0.275
+input = 0.715399
+output = 0.715399
 
 [limit]
 context = 131_000

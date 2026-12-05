@@ -11,8 +11,8 @@ tool_call = true
 open_weights = true
 
 [cost]
-input = 0.32
-output = 1.18
+input = 0.3433915
+output = 1.373566
 
 [limit]
 context = 196_608
