@@ -12,9 +12,9 @@ knowledge = "2024-07"
 open_weights = true
 
 [cost]
-input = 2.0
-output = 8.75
-cache_read = 1.0
+input = 0.5
+output = 2.21
+cache_read = 0.3
 cache_write = 4.0
 
 [limit]
