@@ -6,9 +6,9 @@ reasoning_options = [{ type = "toggle" }, { type = "effort", values = ["none", "
 field = "reasoning_content"
 
 [cost]
-input = 1.20
-output = 4.10
-cache_read = 0.20
+input = 0.19
+output = 4.40
+cache_read = 0.18
 cache_write = 0
 
 [limit]
