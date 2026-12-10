@@ -10,8 +10,8 @@ structured_output = true
 open_weights = true
 
 [cost]
-input = 0.09375
-output = 0.25
+input = 0.075
+output = 0.2
 
 [limit]
 context = 256_000
