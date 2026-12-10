@@ -5,8 +5,8 @@ reasoning_options = []
 field = "reasoning_content"
 
 [cost]
-input = 0.4928
-output = 0.7392
+input = 0.256
+output = 0.512
 cache_read = 0.003625
 
 [limit]
