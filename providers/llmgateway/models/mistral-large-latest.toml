@@ -1,8 +1,8 @@
 base_model = "mistral/mistral-large-latest"
 
 [cost]
-input = 4
-output = 12
+input = 0.7
+output = 2.0999999999999996
 
 [limit]
 context = 128_000
