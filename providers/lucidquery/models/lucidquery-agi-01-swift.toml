@@ -12,8 +12,8 @@ knowledge = "2026-06-05"
 open_weights = false
 
 [cost]
-input = 2.50
-output = 15.00
+input = 2.75
+output = 16.51
 
 [limit]
 context = 300_000
