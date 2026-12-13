@@ -11,7 +11,7 @@ tool_call = true
 
 [cost]
 input = 27
-output = 160
+output = 163.63639999999998
 
 [limit]
 context = 1_050_000
