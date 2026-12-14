@@ -2,8 +2,8 @@ base_model = "alibaba/qwen3.6-plus"
 reasoning_options = []
 
 [cost]
-input = 0.5
-output = 3
+input = 0.3
+output = 1.651
 cache_read = 0.05
 cache_write = 0.625
 
